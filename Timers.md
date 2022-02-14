@@ -23,7 +23,7 @@ The Delay Timer runs a function after a set delay. (The timer's delay is still r
   Starts the timer with delay `<delay>`. This function runs `TimerDelay:setPeriod(p)` with `<delay>` before starting the timer.
 
 * `TimerDelay:stop()`  
-  Cancels the currently running delay operation.
+  Stops the currently running delay operation.
 
 * `TimerDelay:setPeriod(p)`  
   Sets the period to `<p>`.
@@ -43,7 +43,7 @@ The Delay Timer runs a function after a set delay. (The timer's delay is still r
 * `TimerDelay:getTimescale()`  
   Gets the timescale.
 
-* `TimerDelay:step(mFrameTime, ...)`
+* `TimerDelay:step(mFrameTime, ...)`  
   Advances the timer and runs the function when necessary.
 
 # Periodic Timer
@@ -73,7 +73,7 @@ The Periodic Timer runs a function at set intervals.
 * `TimerPeriodic:getTimescale()`  
   Gets the timescale.
 
-* `TimerPeriodic:step(mFrameTime, ...)`
+* `TimerPeriodic:step(mFrameTime, ...)`  
   Advances the timer and runs the function when necessary.
 
 # Rate Timer
