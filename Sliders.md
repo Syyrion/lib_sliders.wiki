@@ -2,6 +2,14 @@
 
 Sliders provide a means to control values over time. They can also run functions like timers.
 
+- [Wave Sliders](#wave-sliders)
+  - [Common Functions](#common-functions)
+  - [Square Slider Functions](#square-slider-functions)
+  - [Triangle Slider Functions](#triangle-slider-functions)
+- [Other Sliders](#other-sliders)
+  - [Target Slider](#target-slider)
+  - [Perlin Slider](#perlin-slider)
+
 # Wave Sliders
 Wave sliders control a value as common waveforms. These include sine, sawtooth, square, and triangle waves. All wave sliders contain the common functions listed below. Functions unique to each slider are contained in their own sections
 
