@@ -20,25 +20,25 @@ The Delay Timer runs a function after a set delay. (The timer's delay is still r
   Creates a new timer with delay `<delay>`, function `<fn>` and timescale `<t>`. If `<noInstantRun>` is true, the timer will wait for the next execution of `TimerDelay:newDelay(p)` before running.
 
 * `TimerDelay:newDelay(delay)`  
-  Starts the timer with delay `<delay>`. This function runs `TimerDelay:setPeriod(p)` with `<delay>` before starting the timer.
+  Starts the timer with delay `<delay>` in seconds. This function runs `TimerDelay:setPeriod(p)` with `<delay>` before starting the timer.
 
 * `TimerDelay:stop()`  
   Stops the currently running delay operation.
 
 * `TimerDelay:setPeriod(p)`  
-  Sets the period to `<p>`.
+  Sets the delay in seconds.
 
 * `TimerDelay:getPeriod()`  
-  Gets the period.
+  Gets the delay.
 
 * `TimerDelay:setFunction(fn)`  
-  Sets the function to `<fn>`.
+  Sets the function.
 
 * `TimerDelay:getFunction()`  
   Gets the function.
 
 * `TimerDelay:setTimescale(t)`  
-  Sets the timescale to `<t>`.
+  Sets the timescale.
 
 * `TimerDelay:getTimescale()`  
   Gets the timescale.
@@ -56,19 +56,19 @@ The Periodic Timer runs a function at set intervals.
   Creates a new timer with period `<p>`, function `<fn>` and timescale `<t>`. If `<noInstantRun>` is true, the first execution of the function is skipped.
 
 * `TimerPeriodic:setPeriod(p)`  
-  Sets the period to `<p>`.
+  Sets the period in seconds.
 
 * `TimerPeriodic:getPeriod()`  
   Gets the period.
 
 * `TimerPeriodic:setFunction(fn)`  
-  Sets the function to `<fn>`.
+  Sets the function.
 
 * `TimerPeriodic:getFunction()`  
   Gets the function.
 
 * `TimerPeriodic:setTimescale(t)`  
-  Sets the timescale to `<t>`.
+  Sets the timescale.
 
 * `TimerPeriodic:getTimescale()`  
   Gets the timescale.
@@ -91,13 +91,13 @@ The Rate Timer is similar to a Periodic Timer. It is used to modify the tick rat
   Creates a new timer with frequency `<hz>` and function `<fn>`.
 
 * `TimerRate:setRate(hz)`  
-  Sets the frequency to `<hz>`.
+  Sets the frequency in hertz.
 
 * `TimerRate:getRate()`  
   Gets the frequency.
 
 * `TimerRate:setFunction(fn)`  
-  Sets the function to `<fn>`.
+  Sets the function.
 
 * `TimerRate:getFunction()`  
   Gets the function.
