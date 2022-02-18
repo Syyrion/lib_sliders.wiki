@@ -55,7 +55,7 @@ Wave sliders control a value as common waveforms. These include sine, sawtooth, 
   Gets the raw phase value.
 
 * `Slider[Sine/Sawtooth/Square/Triangle]:setTimescale(t)`  
-  Sets the timescale.
+  Sets the timescale. The timescale of a wave slider is allowed to be negative. This causes the slider to run backwards.
 
 * `Slider[Sine/Sawtooth/Square/Triangle]:getTimescale()`  
   Gets the timescale.
@@ -135,13 +135,13 @@ The target slider holds a value until instructed to target a new value. It will 
   Gets the function.
 
 * `SliderTarget:setValue(fn)`  
-  Sets the slider's value. Mostly useless as the step function takes care of setting this value.
+  Sets the slider's value. This sets the starting position for the next target event. Also stops any currently running target events.
 
 * `SliderTarget:getValue()`  
   Gets the slider's value.
 
 * `SliderTarget:advance(mFrameTime, ...)`  
-Internally advances the slider but does not update its value. Runs the slider's function when necessary.
+  Internally advances the slider but does not update its value. Runs the slider's function when necessary.
   
 * `SliderTarget:step(mFrameTime, ...)`  
   Advances and updates the slider's value. Runs the slider's function when necessary.

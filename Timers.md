@@ -26,7 +26,7 @@ The Delay Timer runs a function after a set delay. (The timer's delay is still r
   Stops the currently running delay operation.
 
 * `TimerDelay:setPeriod(p)`  
-  Sets the delay in seconds.
+  Sets the delay in seconds. The period of this timer is allowed to be zero.
 
 * `TimerDelay:getPeriod()`  
   Gets the delay.
@@ -54,6 +54,9 @@ The Periodic Timer runs a function at set intervals.
 
 * `TimerPeriodic:new(p, fn, noInstantRun, t)`  
   Creates a new timer with period `<p>`, function `<fn>` and timescale `<t>`. If `<noInstantRun>` is true, the first execution of the function is skipped.
+
+* `TimerPeriodic:reset(noInstantRun)`  
+  Restarts the timer. If `<noInstantRun>` is true, the first execution of the function is skipped.
 
 * `TimerPeriodic:setPeriod(p)`  
   Sets the period in seconds.
@@ -91,7 +94,7 @@ The Rate Timer is similar to a Periodic Timer. It is used to modify the tick rat
   Creates a new timer with frequency `<hz>` and function `<fn>`.
 
 * `TimerRate:setRate(hz)`  
-  Sets the frequency in hertz.
+  Sets the frequency in hertz. Defaults to 240. The frequency must be greater than zero.
 
 * `TimerRate:getRate()`  
   Gets the frequency.
