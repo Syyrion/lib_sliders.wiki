@@ -66,7 +66,7 @@ Wave sliders control a value as common waveforms. These include sine, sawtooth, 
 * `Slider[Sine/Sawtooth/Square/Triangle]:getFunction()`  
   Gets the function.
 
-* `Slider[Sine/Sawtooth/Square/Triangle]:setValue(fn)`  
+* `Slider[Sine/Sawtooth/Square/Triangle]:setValue(x)`  
   Sets the slider's value. Mostly useless as the step function takes care of setting this value.
 
 * `Slider[Sine/Sawtooth/Square/Triangle]:getValue()`  
@@ -134,7 +134,7 @@ The target slider holds a value until instructed to target a new value. It will 
 * `SliderTarget:getFunction()`  
   Gets the function.
 
-* `SliderTarget:setValue(fn)`  
+* `SliderTarget:setValue(x)`  
   Sets the slider's value. This sets the starting position for the next target event. Also stops any currently running target events.
 
 * `SliderTarget:getValue()`  
@@ -184,7 +184,7 @@ The perlin slider generates a single octave of perlin noise. Each slider contain
 * `SliderPerlin:getFunction()`  
   Gets the function.
 
-* `SliderPerlin:setValue(fn)`  
+* `SliderPerlin:setValue(x)`  
   Sets the slider's value. Mostly useless as the step function takes care of setting this value.
 
 * `SliderPerlin:getValue()`  
