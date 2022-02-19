@@ -7,7 +7,6 @@ Timers are objects that run functions at precice points in time.
 - [Periodic Timer](#periodic-timer)
   - [Functions](#functions-1)
 - [Rate Timer](#rate-timer)
-  - [Defaults](#defaults)
   - [Functions](#functions-2)
 
 # Delay Timer
@@ -26,7 +25,7 @@ The Delay Timer runs a function after a set delay. (The timer's delay is still r
   Stops the currently running delay operation.
 
 * `TimerDelay:setPeriod(p)`  
-  Sets the delay in seconds. The period of this timer is allowed to be zero.
+  Sets the delay in seconds. The delay (period) of this timer is allowed to be zero.
 
 * `TimerDelay:getPeriod()`  
   Gets the delay.
@@ -82,11 +81,6 @@ The Periodic Timer runs a function at set intervals.
 # Rate Timer
 
 The Rate Timer is similar to a Periodic Timer. It is used to modify the tick rate of a level. Its period set using hertz instead of seconds.
-
-## Defaults
-
-* `<hz>`  
-  Frequency defaults to 240.
 
 ## Functions
 
