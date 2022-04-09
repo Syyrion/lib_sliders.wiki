@@ -17,7 +17,7 @@ Features include:
     "disambiguator": "library_sliders",
     "name": "sliders",
     "author": "syyrion",
-    "min_version": /* <version number> */
+    "min_version": 2005
 }
 ```
 
