@@ -7,4 +7,4 @@ Features that are depreciated are no longer fully supported. To give time for pa
 ## Log
 
 * Everything contained within the files `slider.lua` and `timer.lua`.
-  * Support expires in late 2022.
+  * Support expires on 12/31/2022.
