@@ -104,10 +104,10 @@ The target slider holds a value until instructed to target a new value. It will 
 * `SliderTarget:new(p, ease, start, t, fn)`  
   Creates a new slider with period `<p>`, easing function `<ease>`, starting value `<start>`, timescale `<t>`, and function `<fn>`.
 
-* `SliderTarget:newTarget(target)`
+* `SliderTarget:newTarget(target)`  
   Starts the slider with target value `<target>`.
 
-* `SliderTarget:stop()`
+* `SliderTarget:stop()`  
   Stops the slider. The value remains at its current position.
 
 * `SliderTarget:setPeriod(p)`  
