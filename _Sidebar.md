@@ -1,5 +1,5 @@
 <p align="center">    
-    <img src="images/sliders.png" height="200">
+    <img src="images/sliders_200.png">
 </p>
 
 * [Home](Home)
