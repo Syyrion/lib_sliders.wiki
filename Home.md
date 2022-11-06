@@ -2,7 +2,7 @@
 
 **Timers and variable control for Open Hexagon**
 
- Normally the task of timing events requires the use of the `onUpdate` function and many conditions and checks which is rather tedious. This library provides an easier and more accessible means to timed events and precise, continuous variable control.
+This library provides a less tedious means to timed events and precise, continuous variable control. Unlike the built in timelines, string comprehension is not used, so it will not crash the game if an error is thrown.
 
 Features include:
  * **Timers** for timed events.
