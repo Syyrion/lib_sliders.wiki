@@ -6,9 +6,5 @@ Features that are depreciated are no longer fully supported. To give time for pa
 
 ## Unsupported
 
-## To Be Removed
-
-## Removed
-
 * Everything contained within the files `slider.lua` and `timer.lua`.
   * Support expired on 12/31/2022.
